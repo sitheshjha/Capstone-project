@@ -70,12 +70,3 @@ WHAT I WANT NEXT:
 
 Continue improving this project at an industry level, step-by-step, without overcomplicating it.
 
-Focus on:
-
-* Clean architecture
-* Strong explanation
-* Practical improvements
-* No unnecessary advanced tools
-
-IMPORTANT:
-Explain everything clearly like I am implementing and learning each part deeply.
